@@ -1,6 +1,6 @@
 # Noel
 
-A 3D Christmas tree for vertical monitors. It sits behind your desktop icons like a live wallpaper.
+A 3D Christmas tree for Windows, supports vertical monitors. It sits behind your desktop icons like a live wallpaper.
 
 Free, for Windows (64-bit).
 
